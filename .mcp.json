@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "zaapi": {
+      "type": "http",
+      "url": "https://openplatform.zaapi.co/mcp"
+    }
+  }
+}

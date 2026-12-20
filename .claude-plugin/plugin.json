@@ -1,0 +1,26 @@
+{
+  "name": "zaapi",
+  "displayName": "Zaapi",
+  "version": "1.0.3",
+  "description": "Work with your Zaapi tickets, customer conversations and contacts: find and summarise conversations, assign and close tickets, and reply to customers.",
+  "author": {
+    "name": "Zaapi",
+    "email": "hello@zaapi.com",
+    "url": "https://www.zaapi.com"
+  },
+  "homepage": "https://www.zaapi.com",
+  "repository": "https://github.com/Zaapi/claude-plugin",
+  "keywords": [
+    "zaapi",
+    "customer-support",
+    "tickets",
+    "conversations",
+    "contacts",
+    "whatsapp"
+  ],
+  "icon": "./icon.png",
+  "documentationUrl": "https://docs.zaapi.com/#section/MCP",
+  "supportUrl": "https://help.zaapi.com/",
+  "privacyPolicyUrl": "https://www.zaapi.com/privacy-policy",
+  "termsOfServiceUrl": "https://www.zaapi.com/terms-of-use"
+}
