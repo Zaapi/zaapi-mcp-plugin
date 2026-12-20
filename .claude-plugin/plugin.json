@@ -13,10 +13,17 @@
   "keywords": [
     "zaapi",
     "customer-support",
+    "customer-service",
+    "helpdesk",
+    "ecommerce",
+    "retail",
     "tickets",
     "conversations",
     "contacts",
-    "whatsapp"
+    "email",
+    "whatsapp",
+    "omnichannel",
+    "inbox"
   ],
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://docs.zaapi.com/#section/MCP",
