@@ -18,7 +18,7 @@
     "contacts",
     "whatsapp"
   ],
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://docs.zaapi.com/#section/MCP",
   "supportUrl": "https://help.zaapi.com/",
   "privacyPolicyUrl": "https://www.zaapi.com/privacy-policy",
