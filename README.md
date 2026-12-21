@@ -19,4 +19,4 @@ Actions that send messages or change data are marked as write actions, so you ca
 
 You can disconnect at any time in Zaapi under Settings → Developers.
 
-Docs: https://docs.zaapi.com/#section/MCP · Privacy: https://www.zaapi.com/privacy-policy · Support: hello@zaapi.com
+Docs: https://docs.zaapi.com/#section/MCP · Privacy: https://www.zaapi.com/privacy-policy · Support: hello@zaapi.com · Source: https://github.com/Zaapi/zaapi-mcp-plugin
