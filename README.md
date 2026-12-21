@@ -1,4 +1,4 @@
-# Zaapi plugin for Claude
+# Zaapi MCP plugin
 
 Work with your Zaapi tickets, customer conversations and contacts: find and summarise conversations, assign and close tickets, and reply to customers.
 
@@ -6,7 +6,7 @@ Zaapi is a customer support platform for online sellers. Businesses use it to ha
 
 This plugin adds the Zaapi connector (`https://openplatform.zaapi.co/mcp`). Sign in with your Zaapi account; no API key needed.
 
-With it, Claude can:
+With it, your AI assistant can:
 
 - Find tickets, filter them by status, assignee, label or channel, and summarise them.
 - Search conversations by what customers said, and read a conversation's full message history and internal comments.
@@ -15,7 +15,7 @@ With it, Claude can:
 - Assign and close tickets, update ticket fields, mark tickets as spam, change conversation labels, mark conversations as read and add internal comments for your team.
 - See your labels, teams, team members, ticket fields and connected channel accounts.
 
-Actions that send messages or change data are marked as write actions, so you can require Claude to ask before using them. What Claude can do depends on your role in Zaapi, and it only sees data from the store you signed in to.
+Actions that send messages or change data are marked as write actions, so you can require your assistant to ask before using them. What it can do depends on your role in Zaapi, and it only sees data from the store you signed in to.
 
 You can disconnect at any time in Zaapi under Settings → Developers.
 

@@ -1,7 +1,7 @@
 {
   "name": "zaapi",
   "displayName": "Zaapi",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Work with your Zaapi tickets, customer conversations and contacts: find and summarise conversations, assign and close tickets, and reply to customers.",
   "author": {
     "name": "Zaapi",
